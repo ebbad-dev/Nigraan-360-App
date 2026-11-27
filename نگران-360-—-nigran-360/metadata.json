@@ -1,0 +1,8 @@
+{
+  "name": "نگران 360 — Nigran 360",
+  "description": "Failure-resilient full-stack examination management, live monitoring, grading, and verifiable reporting platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #F6F5F2;
+  --surface-elevated: #FFFFFF;
+  --surface-subtle: #EFEDE8;
+  --border-hairline: #E2DFD8;
+  --ink-primary: #161B22;
+  --ink-secondary: #434B54;
+  --ink-muted: #646D78;
+  --accent-teal: #0D7377;
+  --accent-teal-hover: #0A5B5E;
+  --accent-teal-soft: #E6F3F3;
+  --status-ok: #15803D;
+  --status-warn: #B45309;
+  --status-err: #B91C1C;
+}
+
+@layer base {
+  html {
+    font-family: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    letter-spacing: -0.02em;
+  }
+
+  .font-mono-num {
+    font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .font-urdu {
+    font-family: "Noto Naskh Arabic", "Noto Nastaliq Urdu", serif;
+    font-feature-settings: "kern" 1, "liga" 1;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Focus visibility for WCAG AA keyboard accessibility */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #0D7377;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
